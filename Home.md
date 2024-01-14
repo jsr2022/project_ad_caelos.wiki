@@ -4,7 +4,7 @@ This project is **very** aspirational! The goal of this project is to make a mor
 -jsr2022
 
 
-Dynamics Simulator# ddd ## ## dddd ### ### dddd
+# Dynamics Simulation
 * 6 degree of freedom simulation (6-dof)
 
 * 3-dof
