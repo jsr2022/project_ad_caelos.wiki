@@ -5,10 +5,22 @@ This project is **very** aspirational! The goal of this project is to make a mor
 
 
 # Dynamics Simulation
-* Dynamics simulation include two major components. Simulating physical phenomena 
+* Dynamics simulation include two major components. Simulating physical phenomena impacting the flight vehicle and the vehicle's response to that phenomena. 
+* This simulation is going to start with Newtonian forces and moments and will assume rigid body dynamics.
+* when building this simulation, it is important to try to separate it into two main parts: stuff that won't be on the final vehicle and logic that will in one way or another, end up on the final vehicle.
+
 ## 6 degree of freedom simulation (6-dof)
+* this covers all aspects of vehicle motion (movement in 3 dimensional space and about each major vehicle axis)
 
 ## 3-dof
+* just looks at translational movement (3 dimensional space)
+### Smart 3-dof
+* look known vehicle properties to determine the required angular rates needed to achieve translational movements
+* these properties can come in the form of time constants 
+* this prevents the vehicle from making _mostly_ physically impossible changes in motion
+### Dumb 3-dof
+* this model just looks at translational movement with no constraints with regard to rotation
+* Most OTIS (NASA Optimal Trajectory analysis by Implicit Simulation) are in this space
 
 
 Control Systems
