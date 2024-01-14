@@ -6,7 +6,7 @@ This project is **very** aspirational! The goal of this project is to make a mor
 
 Dynamics Simulator
 * 6 degree of freedom simulation (6-dof)
-> > > > > > 
+> > > > > > testme
 * 3-dof
 
 
